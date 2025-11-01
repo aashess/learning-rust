@@ -10,7 +10,7 @@
 // fn call_name() {
 //     let name = String::from("Aashish ");
 //     // name.push_str("Jha");
-//     let name2 = name.clone();
+    // let name2 = name.clone();    -----cloning-------
 //     println!("{}", name);
 //     println!("{}", name2);
     
@@ -26,8 +26,6 @@ fn main() {
     println!("{}", len);
     println!("Name2: {}", s1);
     let s2 = s1.clone();
-
-    
 }
 
 fn get_len(s2: String) -> (usize, String) {
